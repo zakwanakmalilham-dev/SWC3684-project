@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=QueueManager
+comment1.params=
+comment1.target=QueueManager()
+comment2.params=carrierList
+comment2.target=void\ sortCarriers(java.util.LinkedList)
+comment3.params=
+comment3.target=void\ displayAllQueues()
+comment4.params=title\ queue
+comment4.target=void\ displayQueue(java.lang.String,\ java.util.Queue)
+comment5.params=args
+comment5.target=void\ main(java.lang.String[])
+numComments=6

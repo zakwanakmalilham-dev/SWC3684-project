@@ -1,0 +1,17 @@
+CR001|J&T Express|Van|SHP001|Perishables|5|2026-06-02|12|450.00
+CR001|J&T Express|Van|SHP002|Electronics|4|2026-06-02|10|300.00
+CR002|Tiong Nam Logistics|Truck|SHP004|Hazardous Materials|2|2026-06-02|20|600.00
+CR002|Tiong Nam Logistics|Truck|SHP005|Perishables|5|2026-06-03|8|200.00
+CR002|Tiong Nam Logistics|Truck|SHP005|Bulk Apparel|3|2026-06-04|15|250.00
+CR003|DroneX Delivery|Delivery|SHP006|Electronics|4|2026-06-04|2|100.00
+CR004|Rail Freight|Train|SHP007|Bulk Apparel|3|2026-06-02|24|700.00
+CR004|Rail Freight|Train|SHP008|Perishables|5|2026-06-02|18|500.00
+CR004|Rail Freight|Train|SHP009|Electronics|4|2026-06-03|20|400.00
+CR004|Rail Freight|Train|SHP010|Hazardous Materials|1|2026-06-03|30|850.00
+CR004|Rail Freight|Train|SHP011|Bulk Apparel|3|2026-06-04|22|650.00
+CR005|Nissin International Logistics|Truck|SHP012|Electronics|4|2026-06-02|14|350.00
+CR005|Nissin International Logistics|Truck|SHP013|Perishables|5|2026-06-03|9|220.00
+CR005|Nissin International Logistics|Truck|SHP014|Bulk Apparel|3|2026-06-03|16|270.00
+CR005|Nissin International Logistics|Truck|SHP015|Hazardous Materials|2|2026-06-04|18|550.00
+CR006|GreenAir Courier|Drone|SHP016|Electronics|4|2026-06-04|3|120.00
+CR006|GreenAir Courier|Drone|SHP017|Perishables|5|2026-06-04|4|150.00
